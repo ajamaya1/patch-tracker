@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:56:18+00:00",
+  "generated_at": "2026-12-03T07:29:35+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
@@ -12,7 +12,7 @@
     "total_patches": 51,
     "total_cves": 3193,
     "exploited_cves": 46,
-    "new_cves": 2948,
+    "new_cves": 2938,
     "by_source": {
       "microsoft": 1,
       "cisa-kev": 34,
@@ -41,7 +41,7 @@
       "title": "November 2026 Security Updates",
       "product": "Microsoft Security Update",
       "version": "2026-Nov",
-      "release_date": "2026-12-02T01:18:18Z",
+      "release_date": "2026-12-02T08:00:00Z",
       "patch_tuesday": "2026-11-10",
       "servicing": {
         "channel": "B",
@@ -21995,7 +21995,7 @@
           "base_score": 7.8,
           "exploited": false,
           "publicly_disclosed": false,
-          "impact": "Elevation of Privilege",
+          "impact": "Denial of Service",
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119382",
           "first_seen": "2026-12-02",
           "due_date": null,
@@ -75749,7 +75749,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 1d"
+          "KEV due in 0d"
         ]
       },
       "affected": {
@@ -75904,7 +75904,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 5d"
+          "KEV overdue by 6d"
         ]
       },
       "affected": {
@@ -76001,7 +76001,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 2d"
+          "KEV overdue by 3d"
         ]
       },
       "affected": {
@@ -76564,18 +76564,17 @@
       "status": "new",
       "cve_count": 3,
       "exploited_count": 3,
-      "new_count": 3,
+      "new_count": 0,
       "ransomware_count": 0,
       "disclosed_count": 3,
       "max_cvss": null,
       "due_date": "2026-11-28",
       "priority": {
-        "score": 100,
+        "score": 98,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "newly released",
-          "KEV overdue by 4d"
+          "KEV overdue by 5d"
         ]
       },
       "affected": {
@@ -76617,7 +76616,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76636,7 +76635,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76655,7 +76654,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-12-09",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76680,18 +76679,17 @@
       "status": "new",
       "cve_count": 1,
       "exploited_count": 1,
-      "new_count": 1,
+      "new_count": 0,
       "ransomware_count": 0,
       "disclosed_count": 1,
       "max_cvss": null,
       "due_date": "2026-11-28",
       "priority": {
-        "score": 100,
+        "score": 98,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "newly released",
-          "KEV overdue by 4d"
+          "KEV overdue by 5d"
         ]
       },
       "affected": {
@@ -76733,7 +76731,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76758,18 +76756,17 @@
       "status": "new",
       "cve_count": 5,
       "exploited_count": 5,
-      "new_count": 5,
+      "new_count": 0,
       "ransomware_count": 0,
       "disclosed_count": 5,
       "max_cvss": null,
       "due_date": "2026-11-28",
       "priority": {
-        "score": 100,
+        "score": 98,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "newly released",
-          "KEV overdue by 4d"
+          "KEV overdue by 5d"
         ]
       },
       "affected": {
@@ -76811,7 +76808,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76830,7 +76827,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76849,7 +76846,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-12-09",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76868,7 +76865,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76887,7 +76884,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76912,18 +76909,17 @@
       "status": "new",
       "cve_count": 1,
       "exploited_count": 1,
-      "new_count": 1,
+      "new_count": 0,
       "ransomware_count": 0,
       "disclosed_count": 1,
       "max_cvss": null,
       "due_date": "2026-11-28",
       "priority": {
-        "score": 100,
+        "score": 98,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "newly released",
-          "KEV overdue by 4d"
+          "KEV overdue by 5d"
         ]
       },
       "affected": {
@@ -76965,7 +76961,7 @@
           "first_seen": "2026-11-25",
           "due_date": "2026-11-28",
           "ransomware": false,
-          "is_new": true,
+          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -77000,7 +76996,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 5d"
+          "KEV overdue by 6d"
         ]
       },
       "affected": {
@@ -77077,7 +77073,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 5d"
+          "KEV overdue by 6d"
         ]
       },
       "affected": {
@@ -78275,7 +78271,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 6d"
+          "KEV overdue by 7d"
         ]
       },
       "affected": {
@@ -78352,7 +78348,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 6d"
+          "KEV overdue by 7d"
         ]
       },
       "affected": {
@@ -78429,7 +78425,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -78506,7 +78502,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -78583,7 +78579,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -78660,7 +78656,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -78737,7 +78733,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -78810,11 +78806,11 @@
       "max_cvss": null,
       "due_date": "2026-12-02",
       "priority": {
-        "score": 85,
+        "score": 98,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 0d"
+          "KEV overdue by 1d"
         ]
       },
       "affected": {
@@ -78893,7 +78889,7 @@
           "actively exploited",
           "ransomware-linked",
           "critical severity",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -78970,7 +78966,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -79047,7 +79043,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 1d"
+          "KEV overdue by 2d"
         ]
       },
       "affected": {
@@ -79502,7 +79498,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 68d"
+          "KEV overdue by 69d"
         ]
       },
       "affected": {
@@ -79617,7 +79613,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -82050,7 +82046,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -82127,7 +82123,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -82204,7 +82200,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 8d"
+          "KEV overdue by 9d"
         ]
       },
       "affected": {
@@ -82281,7 +82277,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 8d"
+          "KEV overdue by 9d"
         ]
       },
       "affected": {
@@ -82358,7 +82354,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 8d"
+          "KEV overdue by 9d"
         ]
       },
       "affected": {
@@ -83706,7 +83702,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -83783,7 +83779,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -83860,7 +83856,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -83937,7 +83933,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -84014,7 +84010,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -84091,7 +84087,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 26d"
+          "KEV overdue by 27d"
         ]
       },
       "affected": {
