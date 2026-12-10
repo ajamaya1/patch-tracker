@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:07:52+00:00",
+  "generated_at": "2026-12-10T07:24:19+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
@@ -9,28 +9,26 @@
     "nvd": 10
   },
   "stats": {
-    "total_patches": 56,
-    "total_cves": 2763,
-    "exploited_cves": 60,
-    "new_cves": 2373,
+    "total_patches": 46,
+    "total_cves": 2756,
+    "exploited_cves": 55,
+    "new_cves": 2384,
     "by_source": {
       "microsoft": 1,
-      "cisa-kev": 39,
-      "nvd": 10,
-      "apple": 6
+      "cisa-kev": 35,
+      "nvd": 10
     },
     "by_severity": {
       "Critical": 10,
-      "High": 40,
-      "unknown": 6
+      "High": 36
     },
     "by_status": {
-      "new": 56
+      "new": 46
     },
     "by_product_kind": {
       "client": 782,
       "server": 1081,
-      "other": 1745
+      "other": 1748
     }
   },
   "patches": [
@@ -65439,7 +65437,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 83d"
+          "KEV overdue by 84d"
         ]
       },
       "affected": {
@@ -65632,7 +65630,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 75d"
+          "KEV overdue by 76d"
         ]
       },
       "affected": {
@@ -65729,7 +65727,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 79d"
+          "KEV overdue by 80d"
         ]
       },
       "affected": {
@@ -66486,1162 +66484,21 @@
       ]
     },
     {
-      "patch_id": "nvd:Adobe",
-      "source": "nvd",
-      "platform": "Adobe",
-      "title": "Adobe",
-      "product": "Adobe",
-      "version": null,
-      "release_date": "2026-12-08",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe",
-      "severity": "Critical",
-      "status": "new",
-      "cve_count": 57,
-      "exploited_count": 0,
-      "new_count": 12,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": 10.0,
-      "due_date": null,
-      "priority": {
-        "score": 75,
-        "band": "critical",
-        "reasons": [
-          "newly released",
-          "critical severity"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 57
-      },
-      "remediation": {
-        "summary": "Patch Adobe to the vendor's fixed release (recent high/critical CVEs from NVD).",
-        "urgency": "high",
-        "note": "Critical-severity fixes included \u2014 schedule promptly.",
-        "links": [
-          {
-            "label": "NVD advisories",
-            "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "Adobe (all installs)",
-            "icon": "\ud83e\udde9",
-            "steps": [
-              "Identify affected versions in your estate (software inventory / SBOM) and upgrade to the vendor's patched build.",
-              "Managed fleets: deploy via your software-deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; remove end-of-life versions.",
-              "Subscribe to the vendor's PSIRT/security advisories so future fixes are caught early; prioritise internet-facing systems."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-113579",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113579",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-113580",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113580",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-114371",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in arbitrary code execution in the context of the current use\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114371",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-119017",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in arbitrary code execution in the context of the current use\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119017",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-119579",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119579",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121274",
-          "severity": "High",
-          "base_score": 7.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in privilege escalation. An attacker could\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121274",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121275",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Missing Authentication for Critical Function vulnerability that could result in a security feature bypass. A\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121275",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121349",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121349",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121350",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could lead to disclosure\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121350",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121351",
-          "severity": "Critical",
-          "base_score": 10.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121351",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121352",
-          "severity": "Critical",
-          "base_score": 10.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121352",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121353",
-          "severity": "Critical",
-          "base_score": 10.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of CRLF Sequences ('CRLF Injection') vulnerability that could result in arbitrary code execution in the \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121353",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121354",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121354",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121355",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121355",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121356",
-          "severity": "Critical",
-          "base_score": 10.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not r\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121356",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121357",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121357",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121887",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121887",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121889",
-          "severity": "Critical",
-          "base_score": 10.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not r\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121889",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121890",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary file system read. A low\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121890",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121892",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the con\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121892",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121894",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121894",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121896",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121896",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121898",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121898",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121900",
-          "severity": "High",
-          "base_score": 8.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121900",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121902",
-          "severity": "Critical",
-          "base_score": 9.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121902",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121904",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts int\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121904",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121906",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121906",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121908",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121908",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121913",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121913",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-122102",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts int\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122102",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-122376",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123253",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Neutralization of Special Elements Used in a Template Engine vulnerability that could result in a Security f\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123253",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123256",
-          "severity": "High",
-          "base_score": 7.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in a Security feature bypass. A low-privileged attacker could\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123266",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123266",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123342",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123721",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123721",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123722",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123723",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123986",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123987",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125675",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125675",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125676",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125676",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125716",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicio\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125717",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125718",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125718",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125723",
-          "severity": "Critical",
-          "base_score": 9.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malici\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125723",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125727",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125727",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125728",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125728",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-127033",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127033",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132868",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132869",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged atta\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132869",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132874",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132875",
-          "severity": "High",
-          "base_score": 7.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could result in a security feature bypass. A low-privil\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132875",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132877",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132877",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-141500",
-          "severity": "Critical",
-          "base_score": 9.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-141501",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-82952",
-          "severity": "High",
-          "base_score": 8.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Latvijas Valsts radio un telev\u012bzijas centrs (LVRTC)\neParakst\u012bt\u0101js 3.0 version 1.10.0-resolute for Linux allows an unauthenticated\nremote attacker to execute arb\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82952",
-          "first_seen": "2026-11-18",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        }
-      ]
-    },
-    {
       "patch_id": "nvd:Fortinet",
       "source": "nvd",
       "platform": "Fortinet",
       "title": "Fortinet",
       "product": "Fortinet",
       "version": null,
-      "release_date": "2026-12-08",
+      "release_date": "2026-12-09",
       "patch_tuesday": null,
       "servicing": null,
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Fortinet",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 95,
+      "cve_count": 106,
       "exploited_count": 0,
-      "new_count": 1,
+      "new_count": 12,
       "ransomware_count": 0,
       "disclosed_count": 0,
       "max_cvss": 9.8,
@@ -67657,7 +66514,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 95
+        "other": 106
       },
       "remediation": {
         "summary": "Patch Fortinet to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -69469,6 +68326,215 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-142383",
+          "severity": "Critical",
+          "base_score": 9.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-142385",
+          "severity": "High",
+          "base_score": 7.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, Fort\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142385",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-142386",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142386",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-142388",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 m\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142388",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-147577",
+          "severity": "Critical",
+          "base_score": 9.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnaly\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149133",
+          "severity": "High",
+          "base_score": 7.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated attacker to cause a deni\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149133",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149134",
+          "severity": "High",
+          "base_score": 7.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, Forti\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149134",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149135",
+          "severity": "High",
+          "base_score": 8.2,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, Forti\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149135",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149136",
+          "severity": "Critical",
+          "base_score": 9.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149137",
+          "severity": "Critical",
+          "base_score": 9.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-149138",
+          "severity": "Critical",
+          "base_score": 9.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
+          "first_seen": "2026-12-09",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-26248",
           "severity": "High",
           "base_score": 8.8,
@@ -69485,6 +68551,1147 @@
           ],
           "products": [
             "Fortinet"
+          ]
+        }
+      ]
+    },
+    {
+      "patch_id": "nvd:Adobe",
+      "source": "nvd",
+      "platform": "Adobe",
+      "title": "Adobe",
+      "product": "Adobe",
+      "version": null,
+      "release_date": "2026-12-08",
+      "patch_tuesday": null,
+      "servicing": null,
+      "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe",
+      "severity": "Critical",
+      "status": "new",
+      "cve_count": 57,
+      "exploited_count": 0,
+      "new_count": 12,
+      "ransomware_count": 0,
+      "disclosed_count": 0,
+      "max_cvss": 10.0,
+      "due_date": null,
+      "priority": {
+        "score": 75,
+        "band": "critical",
+        "reasons": [
+          "newly released",
+          "critical severity"
+        ]
+      },
+      "affected": {
+        "client": 0,
+        "server": 0,
+        "other": 57
+      },
+      "remediation": {
+        "summary": "Patch Adobe to the vendor's fixed release (recent high/critical CVEs from NVD).",
+        "urgency": "high",
+        "note": "Critical-severity fixes included \u2014 schedule promptly.",
+        "links": [
+          {
+            "label": "NVD advisories",
+            "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe"
+          }
+        ],
+        "sections": [
+          {
+            "audience": "Adobe (all installs)",
+            "icon": "\ud83e\udde9",
+            "steps": [
+              "Identify affected versions in your estate (software inventory / SBOM) and upgrade to the vendor's patched build.",
+              "Managed fleets: deploy via your software-deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; remove end-of-life versions.",
+              "Subscribe to the vendor's PSIRT/security advisories so future fixes are caught early; prioritise internet-facing systems."
+            ]
+          }
+        ]
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-113579",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113579",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-113580",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113580",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-114371",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in arbitrary code execution in the context of the current use\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114371",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-119017",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in arbitrary code execution in the context of the current use\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119017",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-119579",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119579",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121274",
+          "severity": "High",
+          "base_score": 7.4,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in privilege escalation. An attacker could\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121274",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121275",
+          "severity": "High",
+          "base_score": 7.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Missing Authentication for Critical Function vulnerability that could result in a security feature bypass. A\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121275",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121349",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121349",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121350",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could lead to disclosure\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121350",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121351",
+          "severity": "Critical",
+          "base_score": 10.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121351",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121352",
+          "severity": "Critical",
+          "base_score": 10.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121352",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121353",
+          "severity": "Critical",
+          "base_score": 10.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of CRLF Sequences ('CRLF Injection') vulnerability that could result in arbitrary code execution in the \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121353",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121354",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121354",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121355",
+          "severity": "Critical",
+          "base_score": 9.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121355",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121356",
+          "severity": "Critical",
+          "base_score": 10.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not r\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121356",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121357",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121357",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121887",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121887",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121889",
+          "severity": "Critical",
+          "base_score": 10.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not r\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121889",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121890",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary file system read. A low\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121890",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121892",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the con\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121892",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121894",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121894",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121896",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121896",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121898",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121898",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121900",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121900",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121902",
+          "severity": "Critical",
+          "base_score": 9.4,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121902",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121904",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts int\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121904",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121906",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file s\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121906",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121908",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in arbitrar\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121908",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121913",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121913",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-122102",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Connect is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts int\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122102",
+          "first_seen": "2026-11-10",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-122376",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123253",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Neutralization of Special Elements Used in a Template Engine vulnerability that could result in a Security f\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123253",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123256",
+          "severity": "High",
+          "base_score": 7.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in a Security feature bypass. A low-privileged attacker could\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123266",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123266",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123342",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123721",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123721",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123722",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123723",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123986",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123987",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125675",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125675",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125676",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125676",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125716",
+          "severity": "Critical",
+          "base_score": 9.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicio\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125717",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125718",
+          "severity": "Critical",
+          "base_score": 9.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125718",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125723",
+          "severity": "Critical",
+          "base_score": 9.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malici\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125723",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125727",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125727",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125728",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125728",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-127033",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127033",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132868",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132869",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged atta\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132869",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132874",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132875",
+          "severity": "High",
+          "base_score": 7.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could result in a security feature bypass. A low-privil\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132875",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132877",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132877",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141500",
+          "severity": "Critical",
+          "base_score": 9.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141501",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-82952",
+          "severity": "High",
+          "base_score": 8.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Latvijas Valsts radio un telev\u012bzijas centrs (LVRTC)\neParakst\u012bt\u0101js 3.0 version 1.10.0-resolute for Linux allows an unauthenticated\nremote attacker to execute arb\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82952",
+          "first_seen": "2026-11-18",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
           ]
         }
       ]
@@ -69744,7 +69951,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 2d"
+          "KEV overdue by 3d"
         ]
       },
       "affected": {
@@ -69836,11 +70043,12 @@
       "max_cvss": null,
       "due_date": "2026-12-17",
       "priority": {
-        "score": 88,
+        "score": 100,
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "newly released"
+          "newly released",
+          "KEV due in 7d"
         ]
       },
       "affected": {
@@ -70031,7 +70239,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 6d"
+          "KEV overdue by 7d"
         ]
       },
       "affected": {
@@ -70108,7 +70316,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 5d"
+          "KEV due in 4d"
         ]
       },
       "affected": {
@@ -70185,7 +70393,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -70281,7 +70489,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -70365,7 +70573,7 @@
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=VMware",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 18,
+      "cve_count": 14,
       "exploited_count": 0,
       "new_count": 0,
       "ransomware_count": 0,
@@ -70382,7 +70590,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 18
+        "other": 14
       },
       "remediation": {
         "summary": "Patch VMware to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -70672,82 +70880,6 @@
           "products": [
             "VMware"
           ]
-        },
-        {
-          "cve_id": "CVE-2026-91754",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Stack-based Buffer Overflow Vulnerability in Hitachi Dynamic Link Manager for VMware.\n\nThis issue affects Hitachi Dynamic Link Manager for VMware: from 8.7.3-00\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91754",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "VMware"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-91755",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Integer Overflow Vulnerability in Hitachi Dynamic Link Manager for VMware.\n\nThis issue affects Hitachi Dynamic Link Manager for VMware: from 8.7.3-00 before 9.0\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91755",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "VMware"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-91756",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "OS Command Injection Vulnerability in Hitachi Dynamic Link Manager for VMware.\n\nThis issue affects Hitachi Dynamic Link Manager for VMware: from 8.7.3-00 before\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91756",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "VMware"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-91757",
-          "severity": "High",
-          "base_score": 7.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "OS Command Injection Vulnerability in Hitachi Dynamic Link Manager for VMware.\n\nThis issue affects Hitachi Dynamic Link Manager for VMware: from 7.3.0-00 before\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91757",
-          "first_seen": "2026-11-10",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "VMware"
-          ]
         }
       ]
     },
@@ -70776,7 +70908,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -70891,7 +71023,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -70968,7 +71100,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -71121,7 +71253,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -71198,7 +71330,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -71275,7 +71407,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -71523,7 +71655,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 13d"
+          "KEV overdue by 14d"
         ]
       },
       "affected": {
@@ -71600,7 +71732,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 13d"
+          "KEV overdue by 14d"
         ]
       },
       "affected": {
@@ -71677,7 +71809,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -71754,7 +71886,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -71831,7 +71963,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -71908,7 +72040,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -71985,7 +72117,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 18d"
+          "KEV overdue by 19d"
         ]
       },
       "affected": {
@@ -72062,7 +72194,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 7d"
+          "KEV overdue by 8d"
         ]
       },
       "affected": {
@@ -72141,7 +72273,7 @@
           "actively exploited",
           "ransomware-linked",
           "critical severity",
-          "KEV overdue by 18d"
+          "KEV overdue by 19d"
         ]
       },
       "affected": {
@@ -72218,7 +72350,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 18d"
+          "KEV overdue by 19d"
         ]
       },
       "affected": {
@@ -72295,7 +72427,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 8d"
+          "KEV overdue by 9d"
         ]
       },
       "affected": {
@@ -74728,7 +74860,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 75d"
+          "KEV overdue by 76d"
         ]
       },
       "affected": {
@@ -74843,7 +74975,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 23d"
+          "KEV overdue by 24d"
         ]
       },
       "affected": {
@@ -75433,7 +75565,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 26d"
+          "KEV overdue by 27d"
         ]
       },
       "affected": {
@@ -75510,7 +75642,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 26d"
+          "KEV overdue by 27d"
         ]
       },
       "affected": {
@@ -75587,7 +75719,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -75664,7 +75796,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -75741,7 +75873,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -75882,1359 +76014,6 @@
           ],
           "products": [
             "Cisco"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:iOS 18.7.12 and iPadOS 18.7.12",
-      "source": "apple",
-      "platform": "iPadOS",
-      "title": "iOS 18.7.12 and iPadOS 18.7.12",
-      "product": "iOS and iPadOS",
-      "version": "18.7.12",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149717",
-      "severity": null,
-      "status": "new",
-      "cve_count": 6,
-      "exploited_count": 0,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 0,
-        "band": "low",
-        "reasons": []
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected iPadOS devices to iOS and iPadOS 18.7.12.",
-        "urgency": "normal",
-        "note": "Apply within your normal patch cycle.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149717"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected iPadOS devices",
-            "icon": "\ud83d\udcf1",
-            "steps": [
-              "On the device: Settings \u25b8 General \u25b8 Software Update \u2014 install iOS and iPadOS 18.7.12 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113971",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149717",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:iOS 26.7.3 and iPadOS 26.7.3",
-      "source": "apple",
-      "platform": "iPadOS",
-      "title": "iOS 26.7.3 and iPadOS 26.7.3",
-      "product": "iOS and iPadOS",
-      "version": "26.7.3",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149716",
-      "severity": null,
-      "status": "new",
-      "cve_count": 8,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 45,
-        "band": "high",
-        "reasons": [
-          "actively exploited"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected iPadOS devices to iOS and iPadOS 26.7.3.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149716"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected iPadOS devices",
-            "icon": "\ud83d\udcf1",
-            "steps": [
-              "On the device: Settings \u25b8 General \u25b8 Software Update \u2014 install iOS and iPadOS 26.7.3 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-111497",
-          "severity": null,
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113960",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113961",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149716",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:iOS 27.2.1 and iPadOS 27.2.1",
-      "source": "apple",
-      "platform": "iPadOS",
-      "title": "iOS 27.2.1 and iPadOS 27.2.1",
-      "product": "iOS and iPadOS",
-      "version": "27.2.1",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149715",
-      "severity": null,
-      "status": "new",
-      "cve_count": 9,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 45,
-        "band": "high",
-        "reasons": [
-          "actively exploited"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected iPadOS devices to iOS and iPadOS 27.2.1.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149715"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected iPadOS devices",
-            "icon": "\ud83d\udcf1",
-            "steps": [
-              "On the device: Settings \u25b8 General \u25b8 Software Update \u2014 install iOS and iPadOS 27.2.1 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-111497",
-          "severity": null,
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113960",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113961",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113963",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149715",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:macOS Golden Gate 27.2.1",
-      "source": "apple",
-      "platform": "macOS",
-      "title": "macOS Golden Gate 27.2.1",
-      "product": "macOS",
-      "version": "27.2.1",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149718",
-      "severity": null,
-      "status": "new",
-      "cve_count": 8,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 45,
-        "band": "high",
-        "reasons": [
-          "actively exploited"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected macOS devices to macOS 27.2.1.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149718"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected macOS devices",
-            "icon": "\ud83d\udcbb",
-            "steps": [
-              "On the device: System Settings \u25b8 General \u25b8 Software Update \u2014 install macOS 27.2.1 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-111497",
-          "severity": null,
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113960",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113961",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149718",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:macOS Sequoia 15.8.3",
-      "source": "apple",
-      "platform": "macOS",
-      "title": "macOS Sequoia 15.8.3",
-      "product": "macOS",
-      "version": "15.8.3",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149720",
-      "severity": null,
-      "status": "new",
-      "cve_count": 8,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 45,
-        "band": "high",
-        "reasons": [
-          "actively exploited"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected macOS devices to macOS 15.8.3.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149720"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected macOS devices",
-            "icon": "\ud83d\udcbb",
-            "steps": [
-              "On the device: System Settings \u25b8 General \u25b8 Software Update \u2014 install macOS 15.8.3 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-111497",
-          "severity": null,
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113960",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113961",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149720",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "apple:macOS Tahoe 26.7.3",
-      "source": "apple",
-      "platform": "macOS",
-      "title": "macOS Tahoe 26.7.3",
-      "product": "macOS",
-      "version": "26.7.3",
-      "release_date": "2026-11-09T00:00:00Z",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://support.apple.com/en-us/149719",
-      "severity": null,
-      "status": "new",
-      "cve_count": 8,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": null,
-      "due_date": null,
-      "priority": {
-        "score": 45,
-        "band": "high",
-        "reasons": [
-          "actively exploited"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 0
-      },
-      "remediation": {
-        "summary": "Update affected macOS devices to macOS 26.7.3.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "Apple security release notes",
-            "url": "https://support.apple.com/en-us/149719"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "All affected macOS devices",
-            "icon": "\ud83d\udcbb",
-            "steps": [
-              "On the device: System Settings \u25b8 General \u25b8 Software Update \u2014 install macOS 26.7.3 and restart if prompted.",
-              "Managed fleets: push the update via MDM (Jamf, Kandji, Intune, Mosyle\u2026) or a software-update enforcement / deferral policy with a deadline.",
-              "Confirm the OS build matches the fixed version afterwards; remind users that a restart is required for kernel fixes."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-111497",
-          "severity": null,
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113960",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113961",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113964",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113965",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113968",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113969",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        },
-        {
-          "cve_id": "CVE-2026-113970",
-          "severity": null,
-          "base_score": null,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": null,
-          "url": "https://support.apple.com/en-us/149719",
-          "first_seen": "2026-11-09",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [],
-          "products": []
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:GPUStack:GPUStack",
-      "source": "cisa-kev",
-      "platform": "GPUStack",
-      "title": "GPUStack GPUStack",
-      "product": "GPUStack",
-      "version": null,
-      "release_date": "2026-11-09",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 1,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 1,
-      "max_cvss": null,
-      "due_date": "2026-11-12",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 27d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 1
-      },
-      "remediation": {
-        "summary": "GPUStack GPUStack has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "GPUStack GPUStack (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-102895",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "GPUStack Improper Authentication Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895",
-          "first_seen": "2026-11-09",
-          "due_date": "2026-11-12",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "GPUStack GPUStack"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:IBM:Aspera Faspex",
-      "source": "cisa-kev",
-      "platform": "IBM",
-      "title": "IBM Aspera Faspex",
-      "product": "IBM",
-      "version": null,
-      "release_date": "2026-11-09",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 1,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 1,
-      "max_cvss": null,
-      "due_date": "2026-11-12",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 27d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 1
-      },
-      "remediation": {
-        "summary": "IBM Aspera Faspex has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "IBM Aspera Faspex (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-123218",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218",
-          "first_seen": "2026-11-09",
-          "due_date": "2026-11-12",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "IBM Aspera Faspex"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:OpenBSD:OpenSSH",
-      "source": "cisa-kev",
-      "platform": "OpenBSD",
-      "title": "OpenBSD OpenSSH",
-      "product": "OpenBSD",
-      "version": null,
-      "release_date": "2026-11-09",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 1,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 1,
-      "max_cvss": null,
-      "due_date": "2026-11-12",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 27d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 1
-      },
-      "remediation": {
-        "summary": "OpenBSD OpenSSH has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "OpenBSD OpenSSH (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-123158",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
-          "first_seen": "2026-11-09",
-          "due_date": "2026-11-12",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "OpenBSD OpenSSH"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:SignalWire:FreeSwitch",
-      "source": "cisa-kev",
-      "platform": "SignalWire",
-      "title": "SignalWire FreeSwitch",
-      "product": "SignalWire",
-      "version": null,
-      "release_date": "2026-11-09",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 1,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 1,
-      "max_cvss": null,
-      "due_date": "2026-11-12",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 27d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 1
-      },
-      "remediation": {
-        "summary": "SignalWire FreeSwitch has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "SignalWire FreeSwitch (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-116779",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "SignalWire FreeSwitch Code Injection Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-          "first_seen": "2026-11-09",
-          "due_date": "2026-11-12",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "SignalWire FreeSwitch"
           ]
         }
       ]
