@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-11T08:58:22+00:00",
+  "generated_at": "2026-12-11T23:35:42+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
     "apple": 191,
-    "cisa-kev": 76,
+    "cisa-kev": 77,
     "microsoft": 1,
     "nvd": 9
   },
   "stats": {
-    "total_patches": 43,
-    "total_cves": 2918,
-    "exploited_cves": 56,
-    "new_cves": 2585,
+    "total_patches": 44,
+    "total_cves": 2818,
+    "exploited_cves": 57,
+    "new_cves": 2587,
     "by_source": {
       "microsoft": 1,
-      "cisa-kev": 33,
+      "cisa-kev": 34,
       "nvd": 9
     },
     "by_severity": {
       "Critical": 10,
-      "High": 33
+      "High": 34
     },
     "by_status": {
-      "new": 43
+      "new": 44
     },
     "by_product_kind": {
-      "client": 785,
-      "server": 1085,
-      "other": 1905
+      "client": 786,
+      "server": 1086,
+      "other": 1803
     }
   },
   "patches": [
@@ -39,7 +39,7 @@
       "title": "December 2026 Security Updates",
       "product": "Microsoft Security Update",
       "version": "2026-Dec",
-      "release_date": "2026-12-11T01:26:56Z",
+      "release_date": "2026-12-11T08:00:00Z",
       "patch_tuesday": "2026-12-08",
       "servicing": {
         "channel": "B",
@@ -57,9 +57,9 @@
       "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 2520,
+      "cve_count": 2521,
       "exploited_count": 4,
-      "new_count": 2520,
+      "new_count": 2521,
       "ransomware_count": 0,
       "disclosed_count": 3,
       "max_cvss": 10.0,
@@ -74,12 +74,12 @@
         ]
       },
       "affected": {
-        "client": 785,
-        "server": 1085,
-        "other": 1507
+        "client": 786,
+        "server": 1086,
+        "other": 1506
       },
       "remediation": {
-        "summary": "Apply the December 2026 Security Updates (785 affecting Windows clients; 1085 affecting Windows Server; 1507 affecting other Microsoft products).",
+        "summary": "Apply the December 2026 Security Updates (786 affecting Windows clients; 1086 affecting Windows Server; 1506 affecting other Microsoft products).",
         "urgency": "critical",
         "note": "4 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
         "links": [
@@ -239,6 +239,7 @@
           "is_new": true,
           "product_kinds": [
             "client",
+            "other",
             "server"
           ],
           "products": [
@@ -260,6 +261,11 @@
             "Windows 11 Version 26H2 for ARM64-based Systems",
             "Windows 11 Version 26H2 for x64-based Systems",
             "Windows 11 version 26H1 for x64-based Systems",
+            "Microsoft Visual Studio 2017 version 15.9",
+            "Microsoft Visual Studio 2019 version 16.11",
+            "Microsoft Visual Studio 2022 version 17.14",
+            "Microsoft Visual Studio 2026 version 18.11",
+            "Microsoft Visual Studio 2026 version 18.13",
             "Windows Server 2016",
             "Windows Server 2016 (Server Core installation)",
             "Windows Server 2019",
@@ -1653,6 +1659,49 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-122184",
+          "severity": "Important",
+          "base_score": 7.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Elevation of Privilege",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122184",
+          "first_seen": "2026-12-11",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "client",
+            "server"
+          ],
+          "products": [
+            "Windows 10 Version 1809 for 32-bit Systems",
+            "Windows 10 Version 1809 for x64-based Systems",
+            "Windows 10 Version 21H2 for 32-bit Systems",
+            "Windows 10 Version 21H2 for ARM64-based Systems",
+            "Windows 10 Version 21H2 for x64-based Systems",
+            "Windows 10 Version 22H2 for 32-bit Systems",
+            "Windows 10 Version 22H2 for ARM64-based Systems",
+            "Windows 10 Version 22H2 for x64-based Systems",
+            "Windows 11 Version 23H2 for ARM64-based Systems",
+            "Windows 11 Version 23H2 for x64-based Systems",
+            "Windows 11 Version 24H2 for ARM64-based Systems",
+            "Windows 11 Version 24H2 for x64-based Systems",
+            "Windows 11 Version 25H2 for ARM64-based Systems",
+            "Windows 11 Version 25H2 for x64-based Systems",
+            "Windows 11 Version 26H1 for ARM64-based Systems",
+            "Windows 11 Version 26H2 for ARM64-based Systems",
+            "Windows 11 Version 26H2 for x64-based Systems",
+            "Windows 11 version 26H1 for x64-based Systems",
+            "Windows Server 2019",
+            "Windows Server 2019 (Server Core installation)",
+            "Windows Server 2022",
+            "Windows Server 2022 (Server Core installation)",
+            "Windows Server 2025",
+            "Windows Server 2025 (Server Core installation)"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-122185",
           "severity": "Important",
           "base_score": null,
@@ -1674,7 +1723,7 @@
         {
           "cve_id": "CVE-2026-122187",
           "severity": "Important",
-          "base_score": 7.4,
+          "base_score": null,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": "Spoofing",
@@ -1687,7 +1736,6 @@
             "other"
           ],
           "products": [
-            "Linux",
             "msquic.openssl on Linux"
           ]
         },
@@ -19097,22 +19145,18 @@
         },
         {
           "cve_id": "CVE-2026-125590",
-          "severity": "Important",
-          "base_score": 7.8,
+          "severity": null,
+          "base_score": null,
           "exploited": false,
           "publicly_disclosed": false,
-          "impact": "Remote Code Execution",
+          "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
           "first_seen": "2026-12-11",
           "due_date": null,
           "ransomware": false,
           "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Microsoft Azure CLI"
-          ]
+          "product_kinds": [],
+          "products": []
         },
         {
           "cve_id": "CVE-2026-125593",
@@ -20215,22 +20259,18 @@
         },
         {
           "cve_id": "CVE-2026-126522",
-          "severity": "Important",
-          "base_score": 7.8,
+          "severity": null,
+          "base_score": null,
           "exploited": false,
           "publicly_disclosed": false,
-          "impact": "Remote Code Execution",
+          "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
           "first_seen": "2026-12-11",
           "due_date": null,
           "ransomware": false,
           "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Microsoft Azure CLI"
-          ]
+          "product_kinds": [],
+          "products": []
         },
         {
           "cve_id": "CVE-2026-126523",
@@ -69340,6 +69380,84 @@
       ]
     },
     {
+      "patch_id": "kev:Vite:Vite",
+      "source": "cisa-kev",
+      "platform": "Vite",
+      "title": "Vite Vite",
+      "product": "Vite",
+      "version": null,
+      "release_date": "2026-12-11",
+      "patch_tuesday": null,
+      "servicing": null,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "severity": "High",
+      "status": "new",
+      "cve_count": 1,
+      "exploited_count": 1,
+      "new_count": 1,
+      "ransomware_count": 0,
+      "disclosed_count": 1,
+      "max_cvss": null,
+      "due_date": "2026-12-14",
+      "priority": {
+        "score": 100,
+        "band": "critical",
+        "reasons": [
+          "actively exploited",
+          "newly released",
+          "KEV due in 3d"
+        ]
+      },
+      "affected": {
+        "client": 0,
+        "server": 0,
+        "other": 1
+      },
+      "remediation": {
+        "summary": "Vite Vite has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
+        "urgency": "critical",
+        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
+        "links": [
+          {
+            "label": "CISA KEV catalog",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          }
+        ],
+        "sections": [
+          {
+            "audience": "Vite Vite (all installs)",
+            "icon": "\ud83c\udf10",
+            "steps": [
+              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
+              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
+              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
+            ]
+          }
+        ]
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-140097",
+          "severity": "High",
+          "base_score": null,
+          "exploited": true,
+          "publicly_disclosed": true,
+          "impact": "Vite Improper Encoding or Escaping of Output Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "first_seen": "2026-12-11",
+          "due_date": "2026-12-14",
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Vite Vite"
+          ]
+        }
+      ]
+    },
+    {
       "patch_id": "kev:Fortinet:FortiAnalyzer and FortiManager",
       "source": "cisa-kev",
       "platform": "Fortinet",
@@ -70423,7 +70541,7 @@
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Fortinet",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 103,
+      "cve_count": 13,
       "exploited_count": 0,
       "new_count": 13,
       "ransomware_count": 0,
@@ -70441,7 +70559,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 103
+        "other": 13
       },
       "remediation": {
         "summary": "Patch Fortinet to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -70467,1678 +70585,6 @@
       },
       "cves": [
         {
-          "cve_id": "CVE-2026-121528",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper certificate validation vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2.0 through 7.2.13, FortiOS 7.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121528",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126144",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126144",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126145",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126145",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126146",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126146",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126147",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 throug\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126147",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126148",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126148",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126149",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A integer overflow or wraparound vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMai\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126149",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126150",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126150",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126151",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect implementation of authentication algorithm vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126151",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126152",
-          "severity": "High",
-          "base_score": 7.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 throu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126152",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126153",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 throug\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126153",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126154",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A out-of-bounds write vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2 all v\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126154",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126155",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2 a\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126155",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126156",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 throu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126156",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126157",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper authentication vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2 a\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126157",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126158",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1 may allow a\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126158",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126159",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 throu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126159",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126160",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper authentication vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2 a\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126160",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126161",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A uncontrolled resource consumption vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8 may al\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126161",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126162",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A xml injection (aka blind xpath injection) vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6 may allow a remote unauthenti\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126162",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126163",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of externally-controlled format string vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1 may allow a remote unauthenticated attacker to execute unau\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126163",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126164",
-          "severity": "Critical",
-          "base_score": 9.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126164",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126165",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A memory allocation with excessive size value vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126165",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126166",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of argument delimiters in a command ('argument injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.2, FortiMail 7.6.0 th\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126166",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126167",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in a command ('command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.2, FortiMail 7.6.0 t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126167",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126168",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of argument delimiters in a command ('argument injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.2, FortiMail 7.6.0 th\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126168",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126169",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of argument delimiters in a command ('argument injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.2, FortiMail 7.6.0 th\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126169",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126170",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper encoding or escaping of output vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.2, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer Cloud 8.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126170",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126171",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of externally-controlled format string vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126171",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126175",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyze\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126175",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126176",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A xml injection (aka blind xpath injection) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126176",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126177",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A xml injection (aka blind xpath injection) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126177",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126178",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A heap-based buffer overflow vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11,\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126178",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126179",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126179",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126180",
-          "severity": "High",
-          "base_score": 8.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126180",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126181",
-          "severity": "High",
-          "base_score": 8.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of hard-coded credentials vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126181",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126182",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper control of generation of code ('code injection') vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiM\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126182",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126183",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126183",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126184",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authentication bypass by spoofing vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126184",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126185",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper control of generation of code ('code injection') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, Fort\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126185",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126211",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper privilege management vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.1 through 7.6.7, FortiAnalyzer Cloud 8.0.0 throug\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126211",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126212",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A heap-based buffer overflow vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11,\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126212",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126213",
-          "severity": "High",
-          "base_score": 7.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyze\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126213",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126214",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authentication bypass by spoofing vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126214",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126215",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, Fo\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126215",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126217",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, Fo\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126217",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126218",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126218",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126219",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126219",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126220",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements in output used by a downstream component ('injection') vulnerability in Fortinet FortiManager 8.0.0, FortiManager \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126220",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126221",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements in output used by a downstream component ('injection') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyze\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126221",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126222",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126222",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126223",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A stack-based buffer overflow vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126223",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126224",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of argument delimiters in a command ('argument injection') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126224",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126225",
-          "severity": "High",
-          "base_score": 7.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A missing authorization vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.7, FortiAnalyzer Cloud 8.0.0 through 8.0.1, FortiAnalyzer\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126225",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126226",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126226",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126227",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A unintended proxy or intermediary ('confused deputy') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnal\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126227",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126228",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A out-of-bounds write vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiA\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126228",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126229",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authorization bypass through user-controlled key vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126229",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126230",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of externally-controlled format string vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126230",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126231",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126231",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126232",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper certificate validation vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126232",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126233",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A unrestricted upload of file with dangerous type vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126233",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126234",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer Cloud 8.0.0, FortiManager 8\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126234",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126235",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126235",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126236",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiA\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126236",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126237",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A loop with unreachable exit condition ('infinite loop') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126237",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126238",
-          "severity": "High",
-          "base_score": 8.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126238",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126239",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A stack-based buffer overflow vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthentic\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126239",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126240",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an ldap query ('ldap injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126240",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126241",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126241",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126242",
-          "severity": "High",
-          "base_score": 7.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an attacker to byp\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126242",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126243",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an attacker to byp\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126243",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126244",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A allocation of resources without limits or throttling vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126244",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126245",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A out-of-bounds write vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated att\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126245",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126246",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A null pointer dereference vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticate\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126246",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126247",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of externally-controlled format string vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126247",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126248",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A insufficiently protected credentials vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an un\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126248",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126249",
-          "severity": "High",
-          "base_score": 7.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper privilege management vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an authentic\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126249",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126250",
-          "severity": "High",
-          "base_score": 8.2,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126250",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126251",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an attacker to byp\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126251",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126252",
-          "severity": "High",
-          "base_score": 8.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126252",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126253",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A authentication bypass by primary weakness vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, Fo\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126253",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126254",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A numeric truncation error vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 throu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126254",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126255",
-          "severity": "High",
-          "base_score": 7.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A path traversal: '../filedir' vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126255",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126256",
-          "severity": "High",
-          "base_score": 7.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126256",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126257",
-          "severity": "Critical",
-          "base_score": 9.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A use of hard-coded password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthentica\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126257",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126258",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A stack-based buffer overflow vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.7 may allow an unauthenticated attacker with wad port access to crash proxy o\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126258",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126259",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A missing authentication for critical function vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126259",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
           "cve_id": "CVE-2026-126260",
           "severity": "Critical",
           "base_score": 9.8,
@@ -72150,44 +70596,6 @@
           "due_date": null,
           "ransomware": false,
           "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126262",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyze\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126262",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Fortinet"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126263",
-          "severity": "Critical",
-          "base_score": 9.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126263",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -76844,7 +75252,7 @@
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Google%20Chrome",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 121,
+      "cve_count": 109,
       "exploited_count": 0,
       "new_count": 0,
       "ransomware_count": 0,
@@ -76861,7 +75269,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 121
+        "other": 109
       },
       "remediation": {
         "summary": "Patch Google Chrome to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -76886,1108 +75294,6 @@
         ]
       },
       "cves": [
-        {
-          "cve_id": "CVE-2026-126840",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Out of bounds write in Network in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126840",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126842",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in ANGLE in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafte\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126842",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126843",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in Turbolev in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pag\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126843",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126846",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Skia in Google Chrome on on Android prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code outside the sandbox via a craft\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126846",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126847",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126847",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126849",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HT\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126849",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126851",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Accessibility in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTM\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126851",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126852",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in MediaStream in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126852",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126859",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Link following in FileSystem in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary code outside t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126859",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126860",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Incorrect authorization in FileSystem in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to potentially execute arb\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126860",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126861",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Media in Google Chrome on on Android prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a craft\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126861",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126862",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Improper input validation in Core in Google Chrome on on Android prior to 157.0.8103.78 allowed a local attacker to bypass web origin policy via a co-installed \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126862",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126863",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in HTML in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126863",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126864",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126864",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126865",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in DOM in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126865",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126866",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Incorrect authorization in Extensions in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary code \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126866",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126867",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Browser in Google Chrome on on Windows prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code outside the sand\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126867",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126868",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HT\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126868",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126869",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Frames in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126869",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126872",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Incorrect authorization in FileSystem in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary code \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126872",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126873",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Extensions in Google Chrome on on Windows prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126873",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126874",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126874",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126875",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Missing authorization in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium sec\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126875",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126876",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Integer overflow in Skia in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126876",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126877",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Dawn in Google Chrome prior to 157.0.8103.78 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outs\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126877",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126879",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Layout in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126879",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126880",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126880",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126881",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Improper initialization in Media in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126881",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126883",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Core in Google Chrome on on Windows prior to 157.0.8103.78 allowed a remote attacker who had compromised the renderer process to execute arbit\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126883",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126885",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in ServiceWorker in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HT\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126885",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126886",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Frames in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126886",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126887",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Animation in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pa\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126887",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126888",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Buffer overflow in Turbolev in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pa\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126888",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126889",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Off-by-one error in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126889",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126890",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Out of bounds read in Media in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a cra\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126890",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126892",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in MediaStream in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126892",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126893",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Out of bounds write in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126893",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126895",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in CSS in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126895",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126896",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Missing authorization in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium sec\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126896",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126897",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126897",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126899",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Elements in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126899",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126900",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in CSS in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126900",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126901",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in PDF in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126901",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126902",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Incorrect reference resolution in Browser in Google Chrome on on Mac prior to 157.0.8103.78 allowed a remote attacker who had compromised the renderer process t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126902",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126903",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Improper state validation in ANGLE in Google Chrome on on Windows prior to 157.0.8103.78 allowed a remote attacker to bypass web origin policy via a crafted HTM\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126903",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126904",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Compositing in Google Chrome prior to 157.0.8103.78 allowed a remote attacker who had compromised the renderer process to execute arbitrary co\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126904",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126905",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Incomplete cleanup in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafte\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126905",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126908",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HT\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126908",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126909",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Passwords in Google Chrome prior to 157.0.8103.78 allowed a remote attacker leveraging social engineering to execute arbitrary code outside th\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126909",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126910",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Type confusion in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126910",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126911",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Accessibility in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTM\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126911",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126912",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Buffer overflow in Skia in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126912",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126915",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use of uninitialized variable in Skia in Google Chrome on on Android prior to 157.0.8103.78 allowed a remote attacker who had compromised the renderer process t\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126915",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126916",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Integer overflow in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126916",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126917",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory corruption in V8 in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126917",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126918",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Layout in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126918",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126919",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in BrowserTag in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML p\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126919",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-126921",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Use after free in Accessibility in Google Chrome prior to 157.0.8103.78 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTM\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126921",
-          "first_seen": "2026-11-11",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Google Chrome"
-          ]
-        },
         {
           "cve_id": "CVE-2026-130906",
           "severity": "High",
@@ -79174,6 +76480,880 @@
           "publicly_disclosed": false,
           "impact": "Use after free in WebView in Google Chrome on on Android prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code outside the sandbox via craf\u2026",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131020",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131021",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Accessibility in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTM\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131021",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131022",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in DOM in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131022",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131023",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Race condition in Core in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131023",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131024",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Incorrect authorization in iOSWeb in Google Chrome on on iOS prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to bypass web origin\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131024",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131025",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds read in ANGLE in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a cr\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131025",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131029",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Improper input validation in Extensions in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to bypass web origin policy into a privileged page via\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131029",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131031",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds write in GPU in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML pa\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131031",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131037",
+          "severity": "Critical",
+          "base_score": 9.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "!MISSING CAUSE! in Chromoting in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via cr\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131037",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131038",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Missing authorization in Editing in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to bypass web origin policy via\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131038",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131039",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Mojo in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to execute arbit\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131039",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131041",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Improper input validation in Editing in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially bypass web origin policy via a crafted HTM\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131041",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131042",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in V8 in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Ch\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131042",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131043",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in HID in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sand\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131043",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131044",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Payments in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a cra\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131044",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131045",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Incorrect authorization in PerformanceAPIs in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to bypass web origin \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131045",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131049",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in SignIn in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to execute arbitrary code\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131049",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131050",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Mojo in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to execute arbit\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131050",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131051",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Incorrect authorization in UI in Google Chrome prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to potentially execute \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131051",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131054",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds write in ANGLE in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131054",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131055",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Improper output encoding in Editing in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to bypass web origin policy \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131055",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131056",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in WebAppInstalls in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to execute arbitrary code outsi\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131056",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131057",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds read in ANGLE in Google Chrome on on Android prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside the sa\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131057",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131059",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Autofill in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pag\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131059",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131060",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Buffer overflow in Media in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131060",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131061",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Buffer overflow in Color in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131061",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131063",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in CameraCapture in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to execute arbitra\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131063",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131065",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Autofill in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pag\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131065",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131068",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in DOM in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted Chrome extens\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131068",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131071",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Confused deputy in Mobile in Google Chrome on on Android prior to 158.0.8127.36 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131071",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131074",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in DeviceBoundSessionCredentials in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131074",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131075",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Improper input validation in DevTools in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to potentially bypass web \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131075",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131077",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds write in Tint in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a cr\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131077",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131078",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Proxy in Google Chrome prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to execute arbitrary code out\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131078",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131079",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Bindings in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pag\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131079",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131082",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in CSS in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131082",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131084",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in XML in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (C\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131084",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131087",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Type confusion in V8 in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HT\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131087",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131088",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Improper input validation in WebAppInstalls in Google Chrome prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to potent\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131088",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131089",
+          "severity": "High",
+          "base_score": 7.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 158.0.8127.36 allowed a local attacker who had compromised the renderer process to exe\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131089",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131090",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Geometry in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML pag\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131090",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131091",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Missing authorization in Autofill in Google Chrome on on Android prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to by\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131091",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131092",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Mojo in Google Chrome on on Windows prior to 158.0.8127.36 allowed a remote attacker who had compromised the renderer process to execute arbit\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131092",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131093",
+          "severity": "High",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in FedCM in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page.\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131093",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131097",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Missing authorization in V8 in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium sec\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131097",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131100",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Use after free in Loader in Google Chrome prior to 158.0.8127.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page.\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131100",
+          "first_seen": "2026-11-17",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Google Chrome"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-131101",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Out of bounds read in Editing in Google Chrome prior to 158.0.8127.36 allowed a remote attacker leveraging social engineering to execute arbitrary code inside t\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131101",
           "first_seen": "2026-11-17",
           "due_date": null,
           "ransomware": false,
