@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:14:39+00:00",
+  "generated_at": "2026-12-12T22:16:03+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
@@ -10,7 +10,7 @@
   },
   "stats": {
     "total_patches": 44,
-    "total_cves": 2853,
+    "total_cves": 2852,
     "exploited_cves": 57,
     "new_cves": 2620,
     "by_source": {
@@ -28,7 +28,7 @@
     "by_product_kind": {
       "client": 786,
       "server": 1086,
-      "other": 1840
+      "other": 1839
     }
   },
   "patches": [
@@ -39,7 +39,7 @@
       "title": "December 2026 Security Updates",
       "product": "Microsoft Security Update",
       "version": "2026-Dec",
-      "release_date": "2026-12-12T01:09:28Z",
+      "release_date": "2026-12-12T08:00:00Z",
       "patch_tuesday": "2026-12-08",
       "servicing": {
         "channel": "B",
@@ -70422,7 +70422,7 @@
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Citrix",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 40,
+      "cve_count": 39,
       "exploited_count": 0,
       "new_count": 16,
       "ransomware_count": 0,
@@ -70440,7 +70440,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 40
+        "other": 39
       },
       "remediation": {
         "summary": "Patch Citrix to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -70892,25 +70892,6 @@
           "impact": "Memory overflow in SSL/TLS/DTLS can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120867",
           "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-120869",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "An unauthenticated attacker can bypass authentication controls to access restricted resources on the Citrix NetScaler Console appliance",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120869",
-          "first_seen": "2026-11-12",
           "due_date": null,
           "ransomware": false,
           "is_new": false,
