@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:16:03+00:00",
+  "generated_at": "2026-12-13T07:22:42+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
@@ -10,7 +10,7 @@
   },
   "stats": {
     "total_patches": 44,
-    "total_cves": 2852,
+    "total_cves": 2840,
     "exploited_cves": 57,
     "new_cves": 2620,
     "by_source": {
@@ -28,7 +28,7 @@
     "by_product_kind": {
       "client": 786,
       "server": 1086,
-      "other": 1839
+      "other": 1827
     }
   },
   "patches": [
@@ -70104,7 +70104,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 2d"
+          "KEV due in 1d"
         ]
       },
       "affected": {
@@ -70182,7 +70182,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 1d"
+          "KEV due in 0d"
         ]
       },
       "affected": {
@@ -70260,7 +70260,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 1d"
+          "KEV due in 0d"
         ]
       },
       "affected": {
@@ -70338,7 +70338,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 56d"
+          "KEV overdue by 57d"
         ]
       },
       "affected": {
@@ -70422,12 +70422,12 @@
       "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Citrix",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 39,
+      "cve_count": 27,
       "exploited_count": 0,
       "new_count": 16,
       "ransomware_count": 0,
       "disclosed_count": 0,
-      "max_cvss": 9.5,
+      "max_cvss": 9.4,
       "due_date": null,
       "priority": {
         "score": 74,
@@ -70440,7 +70440,7 @@
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 39
+        "other": 27
       },
       "remediation": {
         "summary": "Patch Citrix to the vendor's fixed release (recent high/critical CVEs from NVD).",
@@ -70465,177 +70465,6 @@
         ]
       },
       "cves": [
-        {
-          "cve_id": "CVE-2026-107407",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in SMPP traffic can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107407",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107408",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory corruption in DNS / DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107408",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107409",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory corruption in DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107409",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107410",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in NetScaler Push can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107410",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107411",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in RTSP ALG can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107411",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107412",
-          "severity": "Critical",
-          "base_score": 9.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gate\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107412",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107413",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in SAML authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107413",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107414",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in WebAuth authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gate\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107414",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-107415",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in Email OTP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Ga\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107415",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
         {
           "cve_id": "CVE-2026-111334",
           "severity": "Critical",
@@ -70682,63 +70511,6 @@
           "publicly_disclosed": false,
           "impact": "Memory overflow in Base64 decoding in advanced policy expressions leading to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC an\u2026",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111337",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-111340",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in KBA (knowledge-based authentication) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111340",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-111341",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in client-certificate authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix Net\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111341",
-          "first_seen": "2026-11-13",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Citrix"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-111342",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Memory overflow in LDAP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111342",
           "first_seen": "2026-11-13",
           "due_date": null,
           "ransomware": false,
@@ -71539,7 +71311,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 86d"
+          "KEV overdue by 87d"
         ]
       },
       "affected": {
@@ -71732,7 +71504,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 78d"
+          "KEV overdue by 79d"
         ]
       },
       "affected": {
@@ -71829,7 +71601,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 82d"
+          "KEV overdue by 83d"
         ]
       },
       "affected": {
@@ -73429,7 +73201,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 5d"
+          "KEV overdue by 6d"
         ]
       },
       "affected": {
@@ -73525,7 +73297,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 5d"
+          "KEV due in 4d"
         ]
       },
       "affected": {
@@ -73716,7 +73488,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 9d"
+          "KEV overdue by 10d"
         ]
       },
       "affected": {
@@ -73793,7 +73565,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 2d"
+          "KEV due in 1d"
         ]
       },
       "affected": {
@@ -73870,7 +73642,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -73966,7 +73738,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -74385,7 +74157,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 14d"
+          "KEV overdue by 15d"
         ]
       },
       "affected": {
@@ -74500,7 +74272,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 14d"
+          "KEV overdue by 15d"
         ]
       },
       "affected": {
@@ -74577,7 +74349,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 14d"
+          "KEV overdue by 15d"
         ]
       },
       "affected": {
@@ -74730,7 +74502,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 14d"
+          "KEV overdue by 15d"
         ]
       },
       "affected": {
@@ -74807,7 +74579,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -74884,7 +74656,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -75094,7 +74866,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -75171,7 +74943,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -75248,7 +75020,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -75325,7 +75097,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -75402,7 +75174,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -75479,7 +75251,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 19d"
+          "KEV overdue by 20d"
         ]
       },
       "affected": {
@@ -75556,7 +75328,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 21d"
+          "KEV overdue by 22d"
         ]
       },
       "affected": {
@@ -75633,7 +75405,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 10d"
+          "KEV overdue by 11d"
         ]
       },
       "affected": {
@@ -75712,7 +75484,7 @@
           "actively exploited",
           "ransomware-linked",
           "critical severity",
-          "KEV overdue by 21d"
+          "KEV overdue by 22d"
         ]
       },
       "affected": {
@@ -75789,7 +75561,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 21d"
+          "KEV overdue by 22d"
         ]
       },
       "affected": {
@@ -75866,7 +75638,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -78071,7 +77843,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 78d"
+          "KEV overdue by 79d"
         ]
       },
       "affected": {
@@ -78186,7 +77958,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 26d"
+          "KEV overdue by 27d"
         ]
       },
       "affected": {
