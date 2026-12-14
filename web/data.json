@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:43:24+00:00",
+  "generated_at": "2026-12-14T07:26:52+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
@@ -9,26 +9,26 @@
     "nvd": 9
   },
   "stats": {
-    "total_patches": 44,
-    "total_cves": 2829,
-    "exploited_cves": 57,
+    "total_patches": 42,
+    "total_cves": 2824,
+    "exploited_cves": 52,
     "new_cves": 2620,
     "by_source": {
       "microsoft": 1,
-      "cisa-kev": 34,
+      "cisa-kev": 32,
       "nvd": 9
     },
     "by_severity": {
       "Critical": 10,
-      "High": 34
+      "High": 32
     },
     "by_status": {
-      "new": 44
+      "new": 42
     },
     "by_product_kind": {
       "client": 786,
       "server": 1086,
-      "other": 1816
+      "other": 1811
     }
   },
   "patches": [
@@ -70121,7 +70121,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 1d"
+          "KEV due in 0d"
         ]
       },
       "affected": {
@@ -70199,7 +70199,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 0d"
+          "KEV overdue by 1d"
         ]
       },
       "affected": {
@@ -70277,7 +70277,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV due in 0d"
+          "KEV overdue by 1d"
         ]
       },
       "affected": {
@@ -70355,7 +70355,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 57d"
+          "KEV overdue by 58d"
         ]
       },
       "affected": {
@@ -71106,31 +71106,31 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "severity": "High",
       "status": "new",
-      "cve_count": 3,
-      "exploited_count": 3,
+      "cve_count": 2,
+      "exploited_count": 2,
       "new_count": 1,
       "ransomware_count": 0,
-      "disclosed_count": 3,
+      "disclosed_count": 2,
       "max_cvss": null,
-      "due_date": "2026-09-17",
+      "due_date": "2026-10-17",
       "priority": {
         "score": 100,
         "band": "critical",
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 87d"
+          "KEV overdue by 58d"
         ]
       },
       "affected": {
         "client": 0,
         "server": 0,
-        "other": 3
+        "other": 2
       },
       "remediation": {
         "summary": "Cisco Secure Email Gateway has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
         "urgency": "critical",
-        "note": "3 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
+        "note": "2 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
         "links": [
           {
             "label": "CISA KEV catalog",
@@ -71162,25 +71162,6 @@
           "due_date": "2026-12-12",
           "ransomware": false,
           "is_new": true,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Cisco Secure Email Gateway"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-76461",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "Cisco Secure Email Gateway SQL Injection Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76461",
-          "first_seen": "2026-09-14",
-          "due_date": "2026-09-17",
-          "ransomware": false,
-          "is_new": false,
           "product_kinds": [
             "other"
           ],
@@ -71312,7 +71293,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 79d"
+          "KEV overdue by 80d"
         ]
       },
       "affected": {
@@ -71409,7 +71390,7 @@
         "reasons": [
           "actively exploited",
           "newly released",
-          "KEV overdue by 83d"
+          "KEV overdue by 84d"
         ]
       },
       "affected": {
@@ -73009,7 +72990,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 6d"
+          "KEV overdue by 7d"
         ]
       },
       "affected": {
@@ -73105,7 +73086,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 4d"
+          "KEV due in 3d"
         ]
       },
       "affected": {
@@ -73296,7 +73277,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 10d"
+          "KEV overdue by 11d"
         ]
       },
       "affected": {
@@ -73373,7 +73354,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV due in 1d"
+          "KEV due in 0d"
         ]
       },
       "affected": {
@@ -73450,7 +73431,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -73546,7 +73527,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 13d"
+          "KEV overdue by 14d"
         ]
       },
       "affected": {
@@ -73965,7 +73946,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -74080,7 +74061,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -74157,7 +74138,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -74310,7 +74291,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 15d"
+          "KEV overdue by 16d"
         ]
       },
       "affected": {
@@ -74387,7 +74368,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -74464,7 +74445,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 16d"
+          "KEV overdue by 17d"
         ]
       },
       "affected": {
@@ -74674,7 +74655,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 17d"
+          "KEV overdue by 18d"
         ]
       },
       "affected": {
@@ -74751,7 +74732,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 17d"
+          "KEV overdue by 18d"
         ]
       },
       "affected": {
@@ -74828,7 +74809,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -74905,7 +74886,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -74982,7 +74963,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -75059,7 +75040,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 20d"
+          "KEV overdue by 21d"
         ]
       },
       "affected": {
@@ -75136,7 +75117,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 22d"
+          "KEV overdue by 23d"
         ]
       },
       "affected": {
@@ -75213,7 +75194,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 11d"
+          "KEV overdue by 12d"
         ]
       },
       "affected": {
@@ -75292,7 +75273,7 @@
           "actively exploited",
           "ransomware-linked",
           "critical severity",
-          "KEV overdue by 22d"
+          "KEV overdue by 23d"
         ]
       },
       "affected": {
@@ -75369,7 +75350,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 22d"
+          "KEV overdue by 23d"
         ]
       },
       "affected": {
@@ -75446,7 +75427,7 @@
         "band": "critical",
         "reasons": [
           "actively exploited",
-          "KEV overdue by 12d"
+          "KEV overdue by 13d"
         ]
       },
       "affected": {
@@ -77622,198 +77603,6 @@
           ],
           "products": [
             "Google Chrome"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:Check Point:Multiple Products",
-      "source": "cisa-kev",
-      "platform": "Check Point",
-      "title": "Check Point Multiple Products",
-      "product": "Check Point",
-      "version": null,
-      "release_date": "2026-11-13",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 3,
-      "exploited_count": 3,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 3,
-      "max_cvss": null,
-      "due_date": "2026-09-25",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 79d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 3
-      },
-      "remediation": {
-        "summary": "Check Point Multiple Products has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "3 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "Check Point Multiple Products (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-123039",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
-          "first_seen": "2026-11-13",
-          "due_date": "2026-11-16",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Check Point Multiple Products"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-85102",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "Check Point Multiple Products Improper Certificate Validation Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85102",
-          "first_seen": "2026-09-22",
-          "due_date": "2026-09-25",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Check Point Multiple Products"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-93616",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "Check Point Multiple Products Path Traversal Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93616",
-          "first_seen": "2026-09-22",
-          "due_date": "2026-09-25",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Check Point Multiple Products"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "kev:UnrealIRCd:UnrealIRCd",
-      "source": "cisa-kev",
-      "platform": "UnrealIRCd",
-      "title": "UnrealIRCd UnrealIRCd",
-      "product": "UnrealIRCd",
-      "version": null,
-      "release_date": "2026-11-13",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "severity": "High",
-      "status": "new",
-      "cve_count": 1,
-      "exploited_count": 1,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 1,
-      "max_cvss": null,
-      "due_date": "2026-11-16",
-      "priority": {
-        "score": 98,
-        "band": "critical",
-        "reasons": [
-          "actively exploited",
-          "KEV overdue by 27d"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 1
-      },
-      "remediation": {
-        "summary": "UnrealIRCd UnrealIRCd has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
-        "urgency": "critical",
-        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
-        "links": [
-          {
-            "label": "CISA KEV catalog",
-            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "UnrealIRCd UnrealIRCd (all installs)",
-            "icon": "\ud83c\udf10",
-            "steps": [
-              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
-              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
-              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-114713",
-          "severity": "High",
-          "base_score": null,
-          "exploited": true,
-          "publicly_disclosed": true,
-          "impact": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
-          "first_seen": "2026-11-13",
-          "due_date": "2026-11-16",
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "UnrealIRCd UnrealIRCd"
           ]
         }
       ]
