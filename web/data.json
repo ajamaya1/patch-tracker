@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T14:07:48+00:00",
+  "generated_at": "2026-12-22T22:49:16+00:00",
   "new_window_days": 7,
   "window_days": 30,
   "feeds": {
     "apple": 203,
-    "cisa-kev": 92,
+    "cisa-kev": 93,
     "microsoft": 1,
     "nvd": 10
   },
   "stats": {
-    "total_patches": 66,
-    "total_cves": 4362,
-    "exploited_cves": 73,
-    "new_cves": 3880,
+    "total_patches": 67,
+    "total_cves": 4383,
+    "exploited_cves": 74,
+    "new_cves": 3906,
     "by_source": {
       "microsoft": 1,
-      "apple": 12,
-      "cisa-kev": 43,
-      "nvd": 10
+      "cisa-kev": 44,
+      "nvd": 10,
+      "apple": 12
     },
     "by_severity": {
       "Critical": 10,
-      "unknown": 12,
-      "High": 44
+      "High": 45,
+      "unknown": 12
     },
     "by_status": {
-      "new": 66
+      "new": 67
     },
     "by_product_kind": {
       "client": 786,
       "server": 1086,
-      "other": 3004
+      "other": 3025
     }
   },
   "patches": [
@@ -41,7 +41,7 @@
       "title": "December 2026 Security Updates",
       "product": "Microsoft Security Update",
       "version": "2026-Dec",
-      "release_date": "2026-12-22T01:17:06Z",
+      "release_date": "2026-12-22T08:00:00Z",
       "patch_tuesday": "2026-12-08",
       "servicing": {
         "channel": "B",
@@ -59,9 +59,9 @@
       "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec",
       "severity": "Critical",
       "status": "new",
-      "cve_count": 3827,
+      "cve_count": 3847,
       "exploited_count": 4,
-      "new_count": 3827,
+      "new_count": 3847,
       "ransomware_count": 0,
       "disclosed_count": 3,
       "max_cvss": 10.0,
@@ -78,10 +78,10 @@
       "affected": {
         "client": 786,
         "server": 1086,
-        "other": 2814
+        "other": 2834
       },
       "remediation": {
-        "summary": "Apply the December 2026 Security Updates (786 affecting Windows clients; 1086 affecting Windows Server; 2814 affecting other Microsoft products).",
+        "summary": "Apply the December 2026 Security Updates (786 affecting Windows clients; 1086 affecting Windows Server; 2834 affecting other Microsoft products).",
         "urgency": "critical",
         "note": "4 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
         "links": [
@@ -43842,7 +43842,7 @@
         {
           "cve_id": "CVE-2026-141682",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -43937,7 +43937,7 @@
         {
           "cve_id": "CVE-2026-141687",
           "severity": "Critical",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -44165,11 +44165,30 @@
         {
           "cve_id": "CVE-2026-141701",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141702",
+          "severity": "Important",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -44203,7 +44222,7 @@
         {
           "cve_id": "CVE-2026-141704",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 4.7,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -44393,7 +44412,7 @@
         {
           "cve_id": "CVE-2026-141714",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -44621,7 +44640,7 @@
         {
           "cve_id": "CVE-2026-141726",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 4.7,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -44716,7 +44735,7 @@
         {
           "cve_id": "CVE-2026-141732",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -44830,7 +44849,7 @@
         {
           "cve_id": "CVE-2026-141738",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.3,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45075,6 +45094,25 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-141751",
+          "severity": "Critical",
+          "base_score": 4.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-141752",
           "severity": "Important",
           "base_score": 8.8,
@@ -45172,7 +45210,7 @@
         {
           "cve_id": "CVE-2026-141759",
           "severity": "Moderate",
-          "base_score": null,
+          "base_score": 7.5,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45191,7 +45229,7 @@
         {
           "cve_id": "CVE-2026-141760",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45215,6 +45253,25 @@
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141761",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141762",
+          "severity": "Important",
+          "base_score": 6.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -45267,7 +45324,7 @@
         {
           "cve_id": "CVE-2026-141766",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45400,7 +45457,7 @@
         {
           "cve_id": "CVE-2026-141774",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45419,7 +45476,7 @@
         {
           "cve_id": "CVE-2026-141775",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 7.5,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45533,7 +45590,7 @@
         {
           "cve_id": "CVE-2026-141782",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45647,7 +45704,7 @@
         {
           "cve_id": "CVE-2026-141791",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -45785,6 +45842,25 @@
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141799",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141800",
+          "severity": "Low",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -46065,7 +46141,7 @@
         {
           "cve_id": "CVE-2026-141818",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 6.5,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46146,6 +46222,25 @@
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141822",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141823",
+          "severity": "Important",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -46369,7 +46464,7 @@
         {
           "cve_id": "CVE-2026-141835",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.3,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46426,7 +46521,7 @@
         {
           "cve_id": "CVE-2026-141838",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46481,9 +46576,28 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-141842",
+          "severity": "Low",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-141843",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46578,7 +46692,7 @@
         {
           "cve_id": "CVE-2026-141849",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 3.4,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46597,7 +46711,7 @@
         {
           "cve_id": "CVE-2026-141850",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46728,9 +46842,28 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-141858",
+          "severity": "Important",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-141859",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -46977,7 +47110,7 @@
         {
           "cve_id": "CVE-2026-141872",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47110,7 +47243,7 @@
         {
           "cve_id": "CVE-2026-141879",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47148,7 +47281,7 @@
         {
           "cve_id": "CVE-2026-141881",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47167,7 +47300,7 @@
         {
           "cve_id": "CVE-2026-141882",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.8,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47205,7 +47338,7 @@
         {
           "cve_id": "CVE-2026-141884",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47281,7 +47414,7 @@
         {
           "cve_id": "CVE-2026-141889",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 9.6,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47319,7 +47452,7 @@
         {
           "cve_id": "CVE-2026-141891",
           "severity": "Moderate",
-          "base_score": null,
+          "base_score": 6.5,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47490,7 +47623,7 @@
         {
           "cve_id": "CVE-2026-141900",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 3.4,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47509,7 +47642,7 @@
         {
           "cve_id": "CVE-2026-141901",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 8.1,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47604,7 +47737,7 @@
         {
           "cve_id": "CVE-2026-141906",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 4.7,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
@@ -47623,11 +47756,30 @@
         {
           "cve_id": "CVE-2026-141907",
           "severity": "Important",
-          "base_score": null,
+          "base_score": 4.3,
           "exploited": false,
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141907",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141908",
+          "severity": "Important",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -89949,6 +90101,25 @@
           ]
         },
         {
+          "cve_id": "CVE-2026-153237",
+          "severity": "Moderate",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
           "cve_id": "CVE-2026-153238",
           "severity": "Important",
           "base_score": 8.8,
@@ -89994,6 +90165,25 @@
           "publicly_disclosed": false,
           "impact": null,
           "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153240",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-153241",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
           "first_seen": "2026-12-22",
           "due_date": null,
           "ransomware": false,
@@ -92018,6 +92208,196 @@
           ],
           "products": [
             "azl4 rubygem-pdf-reader 2.4.2-16.azl4 on Azure Linux 4.0"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155242",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155244",
+          "severity": "Important",
+          "base_score": 6.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155247",
+          "severity": "Important",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155248",
+          "severity": "Important",
+          "base_score": 8.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155250",
+          "severity": "Important",
+          "base_score": 4.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155251",
+          "severity": "Important",
+          "base_score": 4.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155252",
+          "severity": "Important",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155255",
+          "severity": "Important",
+          "base_score": 7.4,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155256",
+          "severity": "Moderate",
+          "base_score": 4.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-155257",
+          "severity": "Low",
+          "base_score": 4.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": null,
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Microsoft Edge (Chromium-based)"
           ]
         },
         {
@@ -95242,6 +95622,807 @@
             "azl3 tensorflow 2.16.1-11 on Azure Linux 3.0",
             "azl4 cross-gcc 15.2.1-1.azl4 on Azure Linux 4.0",
             "azl4 gcc 15.3.1-2.azl4 on Azure Linux 4.0"
+          ]
+        }
+      ]
+    },
+    {
+      "patch_id": "kev:ServiceNow:ServiceNow AI Platform",
+      "source": "cisa-kev",
+      "platform": "ServiceNow",
+      "title": "ServiceNow ServiceNow AI Platform",
+      "product": "ServiceNow",
+      "version": null,
+      "release_date": "2026-12-22",
+      "patch_tuesday": null,
+      "servicing": null,
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "severity": "High",
+      "status": "new",
+      "cve_count": 1,
+      "exploited_count": 1,
+      "new_count": 1,
+      "ransomware_count": 0,
+      "disclosed_count": 1,
+      "max_cvss": null,
+      "due_date": "2026-12-25",
+      "priority": {
+        "score": 100,
+        "band": "critical",
+        "reasons": [
+          "actively exploited",
+          "newly released",
+          "KEV due in 3d"
+        ]
+      },
+      "affected": {
+        "client": 0,
+        "server": 0,
+        "other": 1
+      },
+      "remediation": {
+        "summary": "ServiceNow ServiceNow AI Platform has a vulnerability on CISA's Known Exploited Vulnerabilities catalog \u2014 update to the vendor's patched release as an emergency.",
+        "urgency": "critical",
+        "note": "1 CVE(s) are being actively exploited \u2014 patch immediately, out-of-band if necessary.",
+        "links": [
+          {
+            "label": "CISA KEV catalog",
+            "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+          }
+        ],
+        "sections": [
+          {
+            "audience": "ServiceNow ServiceNow AI Platform (all installs)",
+            "icon": "\ud83c\udf10",
+            "steps": [
+              "Upgrade to the latest vendor-patched version. Browsers (Chrome, Edge, Firefox) self-update on relaunch \u2014 force a restart of the app to apply it.",
+              "Managed fleets: push the patched build via your deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; block older versions where possible.",
+              "Per CISA BOD 22-01, remediate by the catalog due date; given confirmed in-the-wild exploitation, treat as an emergency change regardless."
+            ]
+          }
+        ]
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-138442",
+          "severity": "High",
+          "base_score": null,
+          "exploited": true,
+          "publicly_disclosed": true,
+          "impact": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+          "first_seen": "2026-12-22",
+          "due_date": "2026-12-25",
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "ServiceNow ServiceNow AI Platform"
+          ]
+        }
+      ]
+    },
+    {
+      "patch_id": "nvd:Adobe",
+      "source": "nvd",
+      "platform": "Adobe",
+      "title": "Adobe",
+      "product": "Adobe",
+      "version": null,
+      "release_date": "2026-12-22",
+      "patch_tuesday": null,
+      "servicing": null,
+      "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe",
+      "severity": "Critical",
+      "status": "new",
+      "cve_count": 35,
+      "exploited_count": 0,
+      "new_count": 5,
+      "ransomware_count": 0,
+      "disclosed_count": 0,
+      "max_cvss": 9.9,
+      "due_date": null,
+      "priority": {
+        "score": 75,
+        "band": "critical",
+        "reasons": [
+          "newly released",
+          "critical severity"
+        ]
+      },
+      "affected": {
+        "client": 0,
+        "server": 0,
+        "other": 35
+      },
+      "remediation": {
+        "summary": "Patch Adobe to the vendor's fixed release (recent high/critical CVEs from NVD).",
+        "urgency": "high",
+        "note": "Critical-severity fixes included \u2014 schedule promptly.",
+        "links": [
+          {
+            "label": "NVD advisories",
+            "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe"
+          }
+        ],
+        "sections": [
+          {
+            "audience": "Adobe (all installs)",
+            "icon": "\ud83e\udde9",
+            "steps": [
+              "Identify affected versions in your estate (software inventory / SBOM) and upgrade to the vendor's patched build.",
+              "Managed fleets: deploy via your software-deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; remove end-of-life versions.",
+              "Subscribe to the vendor's PSIRT/security advisories so future fixes are caught early; prioritise internet-facing systems."
+            ]
+          }
+        ]
+      },
+      "cves": [
+        {
+          "cve_id": "CVE-2026-119015",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code exe\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-119016",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-119579",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119579",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121274",
+          "severity": "High",
+          "base_score": 7.4,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in privilege escalation. An attacker could\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121274",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121275",
+          "severity": "High",
+          "base_score": 7.5,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Missing Authentication for Critical Function vulnerability that could result in a security feature bypass. A\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121275",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121278",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arb\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121278",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-121357",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121357",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-122376",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123253",
+          "severity": "High",
+          "base_score": 8.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Neutralization of Special Elements Used in a Template Engine vulnerability that could result in a Security f\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123253",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123256",
+          "severity": "High",
+          "base_score": 7.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in a Security feature bypass. A low-privileged attacker could\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123266",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123266",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123342",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123721",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could \u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123721",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123722",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123723",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123986",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-123987",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125675",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125675",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125676",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125676",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125716",
+          "severity": "Critical",
+          "base_score": 9.3,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicio\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125717",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125718",
+          "severity": "Critical",
+          "base_score": 9.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125718",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125723",
+          "severity": "Critical",
+          "base_score": 9.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malici\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125723",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125727",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125727",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-125728",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125728",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-127033",
+          "severity": "High",
+          "base_score": 8.1,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127033",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132867",
+          "severity": "High",
+          "base_score": 7.7,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132867",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132868",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132869",
+          "severity": "High",
+          "base_score": 8.8,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged atta\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132869",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132874",
+          "severity": "Critical",
+          "base_score": 9.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132875",
+          "severity": "High",
+          "base_score": 7.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could result in a security feature bypass. A low-privil\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132875",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-132877",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132877",
+          "first_seen": "2026-11-24",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141500",
+          "severity": "Critical",
+          "base_score": 9.0,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execu\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-141501",
+          "severity": "Critical",
+          "base_score": 9.9,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
+          "first_seen": "2026-12-08",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": false,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
+          ]
+        },
+        {
+          "cve_id": "CVE-2026-71358",
+          "severity": "High",
+          "base_score": 8.6,
+          "exploited": false,
+          "publicly_disclosed": false,
+          "impact": "Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this\u2026",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-71358",
+          "first_seen": "2026-12-22",
+          "due_date": null,
+          "ransomware": false,
+          "is_new": true,
+          "product_kinds": [
+            "other"
+          ],
+          "products": [
+            "Adobe"
           ]
         }
       ]
@@ -117403,633 +118584,6 @@
           ],
           "products": [
             "Google Chrome"
-          ]
-        }
-      ]
-    },
-    {
-      "patch_id": "nvd:Adobe",
-      "source": "nvd",
-      "platform": "Adobe",
-      "title": "Adobe",
-      "product": "Adobe",
-      "version": null,
-      "release_date": "2026-12-08",
-      "patch_tuesday": null,
-      "servicing": null,
-      "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe",
-      "severity": "Critical",
-      "status": "new",
-      "cve_count": 30,
-      "exploited_count": 0,
-      "new_count": 0,
-      "ransomware_count": 0,
-      "disclosed_count": 0,
-      "max_cvss": 9.9,
-      "due_date": null,
-      "priority": {
-        "score": 60,
-        "band": "high",
-        "reasons": [
-          "critical severity"
-        ]
-      },
-      "affected": {
-        "client": 0,
-        "server": 0,
-        "other": 30
-      },
-      "remediation": {
-        "summary": "Patch Adobe to the vendor's fixed release (recent high/critical CVEs from NVD).",
-        "urgency": "high",
-        "note": "Critical-severity fixes included \u2014 schedule promptly.",
-        "links": [
-          {
-            "label": "NVD advisories",
-            "url": "https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&search_type=all&query=Adobe"
-          }
-        ],
-        "sections": [
-          {
-            "audience": "Adobe (all installs)",
-            "icon": "\ud83e\udde9",
-            "steps": [
-              "Identify affected versions in your estate (software inventory / SBOM) and upgrade to the vendor's patched build.",
-              "Managed fleets: deploy via your software-deployment tool (Intune, Jamf, SCCM, WSUS-imported) and enforce an app restart; remove end-of-life versions.",
-              "Subscribe to the vendor's PSIRT/security advisories so future fixes are caught early; prioritise internet-facing systems."
-            ]
-          }
-        ]
-      },
-      "cves": [
-        {
-          "cve_id": "CVE-2026-119579",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119579",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121274",
-          "severity": "High",
-          "base_score": 7.4,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could result in privilege escalation. An attacker could\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121274",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121275",
-          "severity": "High",
-          "base_score": 7.5,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Missing Authentication for Critical Function vulnerability that could result in a security feature bypass. A\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121275",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-121357",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121357",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-122376",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123253",
-          "severity": "High",
-          "base_score": 8.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Neutralization of Special Elements Used in a Template Engine vulnerability that could result in a Security f\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123253",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123256",
-          "severity": "High",
-          "base_score": 7.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Incorrect Authorization vulnerability that could result in a Security feature bypass. A low-privileged attacker could\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123256",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123266",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123266",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123342",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123721",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could \u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123721",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123722",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123722",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123723",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123723",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123986",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123986",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-123987",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125675",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125675",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125676",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125676",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125716",
-          "severity": "Critical",
-          "base_score": 9.3,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicio\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125716",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125717",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125718",
-          "severity": "Critical",
-          "base_score": 9.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could res\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125718",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125723",
-          "severity": "Critical",
-          "base_score": 9.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malici\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125723",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125727",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125727",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-125728",
-          "severity": "High",
-          "base_score": 7.7,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could lead to arbitrary fi\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125728",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-127033",
-          "severity": "High",
-          "base_score": 8.1,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker c\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127033",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132868",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132869",
-          "severity": "High",
-          "base_score": 8.8,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged atta\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132869",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132874",
-          "severity": "Critical",
-          "base_score": 9.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. A low-privileged\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132875",
-          "severity": "High",
-          "base_score": 7.6,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could result in a security feature bypass. A low-privil\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132875",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-132877",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132877",
-          "first_seen": "2026-11-24",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-141500",
-          "severity": "Critical",
-          "base_score": 9.0,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execu\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
-          ]
-        },
-        {
-          "cve_id": "CVE-2026-141501",
-          "severity": "Critical",
-          "base_score": 9.9,
-          "exploited": false,
-          "publicly_disclosed": false,
-          "impact": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution\u2026",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
-          "first_seen": "2026-12-08",
-          "due_date": null,
-          "ransomware": false,
-          "is_new": false,
-          "product_kinds": [
-            "other"
-          ],
-          "products": [
-            "Adobe"
           ]
         }
       ]
